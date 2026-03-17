@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+      <link rel="icon" type="image/svg+xml" href="LOGO22.jpg" />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACKATHON</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo">
+  <img src="logo transparent.png" alt="Hackathon Logo" class="hackathon-logo">
+</a>
+
+      <div class="logo-container">
+  <img src="irdlogossssss.png" alt="KL IRD Logo" class="klird-logo" />
+  
+</div>
+      <nav class="navbar">
+        <a href="#home" style="--i:1" class="active">Home</a>
+        <a href="#about" style="--i:2">About</a>
+        <a href="#events" style="--i:3">Timeline</a>
+        <a href="#projects" style="--i:4">Statements</a>
+        <a href="#footer" style="--i:5">Contact</a>
+      </nav>
+    </header>
+    <section class="home" id="home">
+      <div class="home-content">
+        <div class="logos-row">
+  <p></p>
+  </a><img src="sods2.png" alt="SODS Logo" class="logo-img" />
+  <span class="logo-x">X</span>
+  <img src="garuda2.png" alt="GARUDA Logo" class="logo-img" />
+  <span class="logo-x">X</span>
+  <div id="sac">
+  <img src="saclogossssss-removebg-preview.png" alt="Cyber Security Logo" width="200" height="100" style="resize: both; overflow: auto; display: block;" />
+  </div>
+  <span class="logo-x">X</span>
+  <img src="VEDA_WHITE.png" alt="Veda logo" class="logo-img" />
+  <p></p>
+  <p></p>
+  <p></p>
+  <p></p>
+  <p></p>
+  <div id="sac">
+  <img src="sp_tr.png" alt="BZ" width="90" height="90" style="resize: both; overflow: auto; display: block;" />
+  </div>
+  <p></p>
+  <div id="sac">
+  <img src="ksp.png" alt="Sudarsan" width="160" height="160" style="resize: both; overflow: auto; display: block;" />
+  </div>
+  </div>
+
+    
+  <img src="logo2.png" alt="Hackathon Banner" class="hackathon-image" />
+
+        <h3 style="margin-bottom: 5px;">Data Science <span class="text"></span></h3>
+        
+        <p>🚀 Are you ready to solve real-world challenges and win an exciting internship?</p>
+       <div class="countdown-wrapper">
+      <h5 id="headline">REGISTRATION ENDS IN :</h5>
+      <div id="countdown">
+        <ul>
+          <li><span id="days"></span>days</li>
+          <li><span id="hours"></span>Hours</li>
+          <li><span id="minutes"></span>Minutes</li>
+          <li><span id="seconds"></span>Seconds</li>
+        </ul>
+      </div>
+    </div>
+    <script>
+(function () {   
+    const second = 1000,
+          minute = second * 60,
+          hour = minute * 60,
+          day = hour * 24;
+
+    let today = new Date(),
+        yyyy = today.getFullYear(),
+        deadline = new Date(`August 8, ${yyyy} 23:59:59`);
+
+    if (today > deadline) {
+        // Deadline passed
+        document.getElementById("headline").innerText = "REGISTRATIONS CLOSED";
+        document.getElementById("countdown").style.display = "none";
+        document.getElementById("content").style.display = "block";
+        return;
+    }
+
+    const countDown = deadline.getTime(),
+          x = setInterval(function () {
+              const now = new Date().getTime(),
+                    distance = countDown - now;
+
+              document.getElementById("days").innerText = Math.floor(distance / day);
+              document.getElementById("hours").innerText = Math.floor((distance % day) / hour);
+              document.getElementById("minutes").innerText = Math.floor((distance % hour) / minute);
+              document.getElementById("seconds").innerText = Math.floor((distance % minute) / second);
+
+              if (distance < 0) {
+                  document.getElementById("headline").innerText = "REGISTRATIONS CLOSED";
+                  document.getElementById("countdown").style.display = "none";
+                  document.getElementById("content").style.display = "block";
+                  clearInterval(x);
+              }
+          }, 1000);
+})();
+
+</script>
+<div class="font">
+<h6>🌐✈️ All international students may register here 📝👇</h6>
+</div>   
+
+
+
+
+  <div class="dropdown">
+    <p>
+
+</p>
+<p>
+  
+</p>
+  <button class="dropbtn">Register here</button>
+  
+  <div class="dropdown-content">
+    
+
+    <a href="https://unstop.com/hackathons/datavortex-skyintellect-hackathon-2026-koneru-lakshmaiah-education-foundation-kl-university-guntur-1656288" target="_blank">Register via Unstop</a>
+    <a href="https://data-vortex-sky-intellect-2025.devpost.com/?_gl=1*1qvaq0i*_gcl_au*MTQ1NTQ1MDUxNS4xNzUyODA0ODk3*_ga*NjU0MjA4NjQwLjE3NTI4MDQ4OTc.*_ga_0YHJK3Y10M*czE3NTI4MDQ4OTckbzEkZzEkdDE3NTI4MDc5NDAkajUxJGwwJGgw" target="_blank">Register via Devpost</a>
+  </div>
+</div>
+        
+      </div>
+      <script src="main.js"></script>
+    </section>
+
+  
+  
+
+  <section class="about-section" id="about">
+    <h1>About The Hackathon</h1>
+    <div class="card-section">
+      <center><b>DataVortex SkyIntellect is a dynamic 24-hour hackathon, collaboratively organized by the SODS Club, Drone Technology Club, and Cyber Security Club. It unites students and mentors from reputable industries to work intensively on technology-driven solutions addressing real-world challenges.
+
+Mentors and domain experts will be available throughout the event to guide teams and provide feedback. Judges from various countries will be involved in reviewing projects.</b></center>
+      <div class="info-card">
+
+        <h2>Rules & Guidelines</h2>
+        <ul>
+          <li>Team size: 1 to 4 members.</li>
+          <li>Submissions will be accepted only through Unstop or Devpost</li>
+          <li>Participants may not join more than one team.</li>
+          <li>Projects must be original and innovative.</li>
+          <li>Internship opportunities will be offered based on performance.</li>
+          <p><strong>Refer Hackathon guide for More...</strong></p>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h2>Judging Criteria</h2>
+        <ul>
+          <li>Innovation - <span>15%</span></li>
+          <li>Creativity - <span>35%</span></li>
+          <li>Functionality - <span>30%</span></li>
+          <li>Business Model - <span>10%</span></li>
+          <li>Presentation - <span>10%</span></li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h2>Exciting Prizes</h2>
+        <p><strong>Internship Opportunities</strong><br>Cash Rewards, Mementos and More...</p>
+        <p><strong>Top 3 Winners:</strong><br>Awards for the best projects across categories.</p>
+        <p><strong>Refer Hackathon guide for More...</strong></p>
+      </div>
+    </div>
+
+    <div class="club-section">
+      <div class="club-card">
+        <a href="https://sods-klef.vercel.app/" target="_blank" style="text-decoration: none;">
+  <h3>
+    SODS Club
+  </h3>
+</a>
+        <p>
+          The School of Data Science (SODS) fosters a hands-on learning environment for students to explore data science through real-world challenges.
+It encourages collaboration, innovation, and practical skill-building across AI, ML, and analytics fields.
+        </p>
+        <button class="read-more">Read More</button>
+        <div class="modal-content hidden">
+          <p>We aim to be a leading hub for data science education and professional growth on campus.
+The club welcomes all learners, creating an inclusive space for beginners and experts alike.</p>
+        </div>
+      </div>
+
+      <div class="club-card">
+        <a href="https://klgaruda.netlify.app" target="_blank" style="text-decoration: none;">
+        <h3>Garuda Club</h3>
+        </a>
+        <p>
+         GARUDA brings together drone enthusiasts to explore UAV technologies through hands-on innovation.
+        <p>The club promotes creativity, teamwork, and technical excellence in aerial robotics.</p>
+        </p>
+        <button class="read-more">Read More</button>
+        <div class="modal-content hidden">
+          <p>We aim to foster a collaborative space where members design, build, and fly drones with purpose.
+GARUDA thrives on passion, diversity, and shared learning in the field of unmanned systems.</p>
+        </div>
+      </div>
+
+      <div class="club-card">
+        <a href="https://sac.kluniversity.in/Clubpage/7" target="_blank" style="text-decoration: none;">
+        <h3>Cyber Security Club</h3>
+        </a>
+        <p>
+          The Cyber Security Club empowers students with hands-on experience in ethical hacking and secure coding.
+Members explore real-world scenarios like penetration testing and threat analysis through practical sessions.
+        </p>
+        <button class="read-more">Read More</button>
+        <div class="modal-content hidden">
+          <p>We promote participation in CTFs, hackathons, and workshops to sharpen skills and build industry readiness.
+Our goal is to create confident, capable professionals ready to face modern cybersecurity challenges.
+
+</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+
+<section id="events">
+  <h1>Event Timeline</h1>
+  <div class="timeline">
+    <div class="timeline-item left">
+      <div class="content">
+        <h2>HACKATHON LAUNCH</h2>
+        <p>The official start of the Hackathon journey! Teams can start registering and accessing resources for idea development.</p>
+        <span>July 17th</span>
+      </div>
+    </div>
+    <div class="timeline-item right">
+      <div class="content">
+        <h2>IDEAS SUBMISSION WINDOW</h2>
+        <p>Registrations will be accepted through Unstop.
+          Participants are invited to submit their innovative ideas based on the <b>Specific Problem Statements</b> provided.
+        </p>
+        <span>17th July    -    5th August</span>
+      </div>
+    </div>
+    <div class="timeline-item left">
+      <div class="content">
+        <h2>IDEAS SHORTLISTING</h2>
+        <p>A panel of experts will evaluate all submitted ideas on innovation, feasibility, and relevance. Shortlisted teams will proceed to the next round.</p>
+        <span>5th  August   -   20th August</span>
+      </div>
+    </div>
+    <div class="timeline-item right">
+      <div class="content">
+        <h2>ONLINE PRESENTATION</h2>
+        <p>Selected teams will pitch their ideas virtually. Judges will assess clarity, technical depth, and potential impact to decide who moves forward.</p>
+        <span>21st  August   -   30th  August</span>
+      </div>
+    </div>
+    <div class="timeline-item left">
+      <div class="content">
+        <h2>ANNOUNCEMENT OF FINALISTS</h2>
+        <p>Finalist teams advancing to the grand finale will be officially announced on this date.</p>
+       
+        <span>4th September</span>
+      </div>
+    </div>
+    <div class="timeline-item right">
+      <div class="content">
+        <h2>FINAL HACKATHON (OFFLINE)</h2>
+        <p>Finalist teams will participate in a 24hr offline hackathon to develop working prototypes. Prizes and recognition await the most impactful solutions!</p>
+       
+        <span>6th October - 7th October</span>
+      </div>
+    </div>
+    
+  </div>
+  <script>
+  const items = document.querySelectorAll(".timeline-item");
+
+  const isInViewport = el => {
+    const rect = el.getBoundingClientRect();
+    return rect.top <= window.innerHeight * 0.8;
+  };
+
+  const run = () => {
+    items.forEach(item => {
+      if (isInViewport(item)) {
+        item.classList.add("show");
+      }
+    });
+  };
+
+  window.addEventListener("load", run);
+  window.addEventListener("scroll", run);
+</script>
+
+</section>
+
+<section class="projects" id="projects">
+  <h1>Guidelines & Problem Statements</h1>
+  <p></p>
+  <p></p>
+</br>
+  <p class="pdf-intro">All participants must have to follow hackathon rules and structure. 
+    Ensure your submissions comply with the timelines, formats, and eligibility criteria. Participants must build their proposed solutions based on the specific problem statements provided by the organizing team.</p>
+
+<p class="pdf-intro">🔗 Refer the given Hackathon brochure to get more clarity on rules, team size, submission format, and judging criteria.</p>
+<p class="pdf-intro">📄 Please refer provided problem statements document for detailed descriptions and requirements. 
+Make sure your idea is selected from the provided problem statements.</p>
+</br>
+  <div class="pdf-catalog">
+    <p></p>
+    <div class="pdf-card">
+      <a href="Hackathon broucher.pdf" target="_blank">
+        <img src="h1.png" alt="Problem 1" class="pdf-image" />
+        <div class="pdf-overlay">
+          <span>Hackathon Guide</span>
+        </div>
+      </a>
+    </div>
+    <p>
+
+    </p>
+    <div class="pdf-card">
+      <a href="Hackathon Problem Statements.pdf" target="_blank">
+        <img src="h2.png" alt="Problem 2" class="pdf-image" />
+        <div class="pdf-overlay">
+          <span>Problem Statements</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- HTML -->
+<section class="competitors-section" aria-label="Our Competitors">
+  <h1>Our Sponsors</h1>
+  <div class="sponsors-container">
+    <div class="sponsor-card">
+  <a href="https://www.linkedin.com/company/13576644/" target="_blank">
+    <img src="sp2.jpg" alt="BeingZero" />
+  </a>
+</div>
+<div class="sponsor-card">
+  <a href="https://www.roxyflour.com/wheat-flour-maida" target="_blank">
+    <img src="ksp1.png" alt="ksp"/>
+  </a>
+</div>
+  </div>
+</section>
+
+<section class="h2s-footer" id="footer">
+  <div class="h2s-container">
+    <!-- Left: Logo and newsletter -->
+    <div class="h2s-left">
+      <img src="logo transparent.png" alt="H2S Logo" class="footer-logo" />
+      <h2 class="footer-logo"><span class="highlight">DATAVORTEX </span>SKYINTELLECT</h2>
+      <p class="footer-tagline"><b>Join our hackathon!</b>
+      Showcase your talent and innovation for a chance to win exciting prizes and secure an exclusive internship opportunity.</p>
+      
+      
+    </div>
+
+    <!-- Middle: Flagship -->
+    <div class="h2s-mid">
+      <h3>QUICK LINKS</h3>
+      <ul>
+        <a href="#home">Home</a>
+        <br>
+        <a href="#about">About</a>
+        <br>
+        <a href="#events">Timeline</a>
+        <br>
+        <a href="#projects">Problem Statements</a>
+        <br>
+<div class="dropdown">
+  <button class="dropbtn">Register here</button>
+  <div class="dropdown-content">
+    <a href="https://unstop.com/o/gBl31SL?lb=gaE1WsqI&utm_medium=Share&utm_source=shortUrl" target="_blank">Register via Unstop</a>
+    <a href="https://data-vortex-sky-intellect-2025.devpost.com/?_gl=1*1qvaq0i*_gcl_au*MTQ1NTQ1MDUxNS4xNzUyODA0ODk3*_ga*NjU0MjA4NjQwLjE3NTI4MDQ4OTc.*_ga_0YHJK3Y10M*czE3NTI4MDQ4OTckbzEkZzEkdDE3NTI4MDc5NDAkajUxJGwwJGgw" target="_blank">Register via Devpost</a>
+  </div>
+</div>      </ul>
+    </div>
+    <div class="h2s-mid">
+       <h3>CONTACT</h3>
+      <ul>
+        <h2>📢 Organizing Committee</h2>
+        <span class="icon">📞</span> Ch. Rupesh: +91 7995665471
+        <br>
+        <span class="icon">📞</span> B.Charan: +91 8328279515
+        <br>
+        <span class="icon">📞</span> Hemavardhan: +91 9390672203
+        <br>
+        <span class="icon">📞</span> Rohith: +91 91825 36673
+        
+        <br>
+
+        <span class="icon">📧</span> <a href="datavortexskyintellect2025@gmail.com">datavortexskyintellect2025@gmail.com</a>
+      </ul>
+    </div>
+    
+
+    <!-- Right: Contact -->
+    <div class="h2s-right">
+      <h3><b>Data Vortex SkyIntellect 2025</b></h3>
+      <p></p>
+      
+      <p><strong>K L University : </strong> Green Fields, Vaddeswaram, Guntur, Andhra Pradesh 522502</p>
+    </div>
+  </div>
+
+  <div class="h2s-contact">
+    <div>
+      <h4>Connect with Us</h4>
+      <span class="icon">📍</span> KLUniversity, Vijayawada
+      <p><strong>For More Details:  <span class="icon">📧</span> <a href="datavortexskyintellect2025@gmail.com">datavortexskyintellect2025@gmail.com</a> </strong>
+      <p><strong>Phone:</strong> +91 9392859211</p>
+    </div>
+    
+  </div>
+
+  <div class="h2s-bottom">
+    <p>2025 © All rights reserved by datavortexskyintellect2025</p>
+    <div class="legal">
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy & Policy</a>
+    </div>
+    <div class="certs">
+      <img src="sods2.png" alt="SODS" />
+      <img src="garuda2.png" alt="GARUDA" />
+      <img src="saclogossssss-removebg-preview.png" alt="KL SAC" />
+      <img src="VEDA_WHITE.png" alt="VEDA" />
+    </div>
+  </div>
+</section>
+
+<!-- Font Awesome for social icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  </body>
+</html>
